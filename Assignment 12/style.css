@@ -347,3 +347,87 @@ body.games-page {
 body.audio-page {
     background-color: #c59292;
 }
+
+.audio-theme .project-item a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 20px;
+    background-color: #c75b5b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.audio-theme .project-item a:hover {
+    background-color: #8f3030;
+}
+
+.audio-theme .project-item img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 6px;
+}
+
+
+/* Consistent movie poster layout */
+.audio-theme .project-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+/* Poster sizing */
+.audio-theme .project-item img {
+    width: 180px;
+    height: 270px;
+    object-fit: contain;
+    object-position: center;
+    flex-shrink: 0;
+    display: block;
+    margin: 0;
+}
+
+/* Description area */
+.audio-theme .project-item .project-info {
+    flex: 1;
+    text-align: left;
+}
+
+
+/* Keep movie descriptions and links inside the card */
+.audio-theme .project-item .project-info {
+    flex: 1;
+    min-width: 0;
+    max-width: 750px;
+    overflow-wrap: break-word;
+}
+
+.audio-theme .project-item .project-info a {
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+}
+
+.audio-theme .project-item a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: 110px;
+    height: 80px;
+    min-width: 110px;
+    flex-shrink: 0;
+
+    padding: 10px;
+    text-align: center;
+    white-space: normal;
+    box-sizing: border-box;
+}
